@@ -1,0 +1,13 @@
+{
+  "name": "archivador-fotos-agua-en-red",
+  "version": "1.0.0",
+  "description": "Archivador automático de evidencias fotográficas — Agua en Red IMSS",
+  "main": "archivador.js",
+  "scripts": {
+    "start": "node archivador.js"
+  },
+  "dependencies": {
+    "chokidar": "^3.6.0",
+    "xlsx": "^0.18.5"
+  }
+}
